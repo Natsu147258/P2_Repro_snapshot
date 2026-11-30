@@ -1,0 +1,18 @@
+# P2 复现环境（Windows / RTX 4060 Laptop 8GB）
+# 与 upstream/internvl/requirements.txt 对齐，去掉 flash-attn（Windows 不可用，改走 SDPA）
+# 安装：
+#   G:\P2_Repro\venv\Scripts\python.exe -m pip install -r requirements.txt
+
+torch==2.8.0
+torchvision==0.23.0
+transformers>=4.57.0
+datasets>=4.0.0
+accelerate>=1.10.0
+bitsandbytes>=0.48.0
+pillow>=11.0.0
+opencv-python>=4.10.0
+numpy>=2.0.0
+tqdm>=4.66.0
+jsonlines>=4.0.0
+kornia>=0.7.4
+pytest>=8.0.0

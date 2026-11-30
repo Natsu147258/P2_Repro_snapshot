@@ -1,0 +1,47 @@
+# P2 快照仓库 .gitignore
+# 自动同步只搬 code/ docs/ deploy/ 三个目录，这里再兜一层底，防止以后手滑推上不该推的东西。
+
+# 数据与权重（快照本来就不含这些）
+data/
+**/data/
+*.npy
+*.npz
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.onnx
+*.h5
+*.pkl
+*.mp4
+*.mov
+*.avi
+
+# 环境与缓存
+venv/
+vs_env/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 私密 env 和日志
+.frontier_env
+.p2_env
+.env
+*.log
+auto_push.log
+
+# 压缩包与临时文件
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+~$*
+Thumbs.db
+desktop.ini
