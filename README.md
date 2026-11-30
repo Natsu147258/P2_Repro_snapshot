@@ -8,12 +8,13 @@ P²（2604.12896v1）复刻工程的**离线代码快照**，由本机 `G:\P2_Re
 
 | 来源 | 说明 |
 |---|---|
-| `G:\P2_Repro\code\` | 全部复刻脚本（*.py、requirements.txt） |
-| `G:\P2_Repro\docs\` | 复现文档、表格核对、Route1 记录、图 |
-| `G:\P2_Repro\deploy\` | AutoDL 部署与队列脚本 |
+| `G:\P2_Repro\code\` | 全部复刻脚本（*.py、requirements.txt），95 个 |
+| `G:\P2_Repro\docs\` | 复现文档、表格核对、Route1 记录、图，31 个 |
 | `G:\P2_Repro\.frontier_env.template` | 环境变量模板（空值） |
 
-**不会**同步：`data/`、`results*/`、`logs/`、`env/`、`venv/`、`vs_env/`、`upstream/`、`_backup/`、`_scratch/`、`_trash/`、`_deploy_pkg/`、`.workbuddy/`、任何 `*.log` / `*.pyc` / `__pycache__`。
+合计 129 个文件（95 + 31 + 3 个根文件）。
+
+**不会**同步：`deploy/`、`data/`、`results*/`、`logs/`、`env/`、`venv/`、`vs_env/`、`upstream/`、`_backup/`、`_scratch/`、`_trash/`、`_deploy_pkg/`、`.workbuddy/`、任何 `*.log` / `*.pyc` / `__pycache__`。
 
 **私密文件硬性排除**：`.frontier_env`、`.p2_env`、`.env` —— 带 API key，永远不进仓库。
 
@@ -29,4 +30,4 @@ P²（2604.12896v1）复刻工程的**离线代码快照**，由本机 `G:\P2_Re
 git clone https://github.com/Natsu147258/P2_Repro_snapshot.git
 ```
 
-再把 `data/`、模型权重、`venv/` 按 `deploy/` 里的脚本重新拉一遍即可。
+再把 `data/`、模型权重、`venv/` 按原流程重新拉一遍即可（云机部署脚本在源机 `G:\P2_Repro\deploy\`，不在本快照内）。
